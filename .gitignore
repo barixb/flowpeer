@@ -1,0 +1,63 @@
+# Build outputs and locally installed toolchains, at any depth.
+target/
+target-*/
+__pycache__/
+*.py[cod]
+*.rlib
+*.rmeta
+*.pdb
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.lib
+
+# Distribution packages, backups and generated archives.
+/deliverables/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.bak
+*.log
+
+# Personal session profiles and local state.
+flowpeer-profile/
+BurstPeer-profile/
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.cbm*/
+
+# Publish only reproducible research inputs, never local run evidence.
+/research/*
+!/research/backend-qualification/
+/research/backend-qualification/*
+!/research/backend-qualification/fixtures/
+!/research/backend-qualification/scripts/
+/research/backend-qualification/scripts/*
+!/research/backend-qualification/scripts/wire_peer.py
+!/research/v1-acceptance/
+/research/v1-acceptance/*
+!/research/v1-acceptance/README.md
+
+# Historical machine-generated diagnostics stay local.
+/docs/*.txt
+/docs/*.json
+/docs/*.csv
+/docs/**/test-output.txt
+/docs/**/test-results.csv

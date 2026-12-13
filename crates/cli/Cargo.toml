@@ -1,0 +1,21 @@
+[package]
+name = "burstpeer-cli"
+version = "0.1.0"
+edition = "2024"
+rust-version.workspace = true
+publish = false
+
+[[bin]]
+name = "flowpeer-cli"
+path = "src/main.rs"
+
+[dependencies]
+burstpeer-engine = { path = "../engine" }
+burstpeer-application = { path = "../application" }
+burstpeer-contracts = { path = "../contracts" }
+burstpeer-protocol-v2 = { path = "../protocol-v2" }
+burstpeer-api = { path = "../api" }
+
+
+[lints]
+workspace = true

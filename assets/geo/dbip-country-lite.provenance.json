@@ -1,0 +1,16 @@
+{
+  "source": "https://download.db-ip.com/free/dbip-country-lite-2026-12.csv.gz",
+  "release": "2026-12",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "IP Geolocation by DB-IP, https://db-ip.com/",
+  "compressed_bytes": 4507360,
+  "expanded_bytes": 31081833,
+  "records": 711243,
+  "archive_sha256": "903c1c7f052b5a42683c5b81190b4017a1f6356de6950fe7ef6218960684792d",
+  "csv_sha256": "e6737dffa9fa0b5586ae25ccfebfd8fcc3d81bcc85e842735d414495a1c50fa0",
+  "output": "E:\\burstpeer\\assets\\geo\\dbip-country-lite.csv",
+  "precision": "country only; no city or peer coordinates",
+  "acquisition": "official HTTPS download",
+  "hash_note": "SHA-256 recorded locally after TLS download; no independently signed digest claimed"
+}

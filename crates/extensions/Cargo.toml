@@ -1,0 +1,9 @@
+[package]
+name = "burstpeer-extensions"
+version = "0.1.0"
+edition = "2024"
+rust-version.workspace = true
+publish = false
+
+[lints]
+workspace = true

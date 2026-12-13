@@ -1,0 +1,5 @@
+IP Geolocation by DB-IP
+https://db-ip.com/
+DB-IP Country Lite, Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Country-only estimate; reduced coverage and accuracy.

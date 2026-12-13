@@ -1,0 +1,11 @@
+* text=auto
+*.md text eol=lf
+*.bin binary
+*.torrent binary
+*.png binary
+*.ico binary
+
+# Bundled third-party data should not dominate language statistics.
+assets/geo/*.csv linguist-vendored=true
+crates/desktop/assets/flags/* linguist-vendored=true
+crates/desktop/assets/world_land_centidegrees.txt linguist-vendored=true

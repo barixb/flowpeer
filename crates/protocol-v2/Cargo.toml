@@ -1,0 +1,13 @@
+[package]
+name = "burstpeer-protocol-v2"
+version = "0.1.0"
+edition = "2024"
+rust-version.workspace = true
+publish = false
+description = "Bounded BitTorrent metadata, magnet and integrity primitives"
+
+[lib]
+path = "src/lib.rs"
+
+[lints]
+workspace = true

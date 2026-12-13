@@ -1,0 +1,29 @@
+[package]
+name = "burstpeer-desktop"
+version = "0.1.0"
+edition = "2024"
+rust-version.workspace = true
+publish = false
+
+[lib]
+name = "burstpeer_desktop"
+path = "src/lib.rs"
+
+[features]
+default = ["native"]
+native = ["dep:eframe", "dep:reqwest", "dep:tokio", "dep:image"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "=0.13.5", optional = true, default-features = false, features = ["rustls"] }
+tokio = { version = "1", optional = true, features = ["rt", "time", "net"] }
+image = { version = "=0.25.10", optional = true, default-features = false, features = ["png"] }
+eframe = { version = "=0.33.3", optional = true, default-features = false, features = ["accesskit", "default_fonts", "glow"] }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "=0.61.3", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_System_Com", "Win32_UI_Shell", "Win32_UI_Shell_Common", "Win32_UI_WindowsAndMessaging"] }
+
+
+[lints]
+workspace = true

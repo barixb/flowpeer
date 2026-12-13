@@ -1,0 +1,13 @@
+[package]
+name = "burstpeer-api"
+version = "0.1.0"
+edition = "2024"
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+burstpeer-application = { path = "../application" }
+
+
+[lints]
+workspace = true

@@ -1,0 +1,24 @@
+[package]
+name = "burstpeer-launcher"
+version = "0.1.0"
+edition = "2024"
+rust-version.workspace = true
+publish = false
+
+[[bin]]
+name = "flowpeer"
+path = "src/main.rs"
+
+[dependencies]
+burstpeer-application = { path = "../application" }
+burstpeer-protocol-v2 = { path = "../protocol-v2" }
+burstpeer-contracts = { path = "../contracts" }
+burstpeer-desktop = { path = "../desktop" }
+burstpeer-observability = { path = "../observability" }
+
+[dev-dependencies]
+burstpeer-engine = { path = "../engine" }
+
+
+[lints]
+workspace = true

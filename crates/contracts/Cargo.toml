@@ -1,0 +1,11 @@
+[package]
+name = "burstpeer-contracts"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "Versioned domain contracts for BurstPeer"
+
+[lints]
+workspace = true
+

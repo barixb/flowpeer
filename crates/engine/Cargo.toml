@@ -1,0 +1,20 @@
+[package]
+name = "burstpeer-engine"
+version = "0.1.0"
+edition = "2024"
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+burstpeer-contracts = { path = "../contracts" }
+burstpeer-protocol-v2 = { path = "../protocol-v2" }
+burstpeer-storage = { path = "../storage" }
+anyhow = "1"
+librqbit = { version = "=9.1.0", default-features = false, features = ["rust-tls"] }
+tokio = { version = "1", features = ["rt-multi-thread", "time", "sync", "macros"] }
+
+[lib]
+path = "src/lib.rs"
+
+[lints]
+workspace = true
